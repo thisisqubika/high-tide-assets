@@ -1,0 +1,167 @@
+<% embed = ->(f) {
+     path = File.join(VIEWS_PATH, 'order_mailer', f)
+     ext  = File.extname(f).delete('.')
+     mime = ext == 'svg' ? 'image/svg+xml' : "image/#{ext}"
+     "data:#{mime};base64,#{Base64.strict_encode64(File.binread(path))}"
+   }
+%>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style><%= File.read(File.join(VIEWS_PATH, 'layouts/vars.css')) %></style>
+  <style><%= File.read(File.join(VIEWS_PATH, 'layouts/style.css')) %></style>
+  <style>
+   @page {
+     size: 600px 1800px;
+     margin: 0;
+   }
+   html, body {
+     margin: 0;
+     padding: 0;
+     width: 600px;
+     height: 1800px;
+     overflow: hidden;
+   }
+   a, button, input, select, h1, h2, h3, h4, h5, * {
+       box-sizing: border-box;
+       margin: 0;
+       padding: 0;
+       border: none;
+       text-decoration: none;
+       background: none;
+       -webkit-font-smoothing: antialiased;
+   }
+   menu, ol, ul {
+       list-style-type: none;
+       margin: 0;
+       padding: 0;
+   }
+  </style>
+</head>
+<body>
+<div class="qr-code">
+  <div class="content">
+    <div class="header">
+      <div class="logomark">
+        <div class="content2">
+          <img class="image-2-vectorized" src="<%= embed.call('image-2-vectorized0.svg') %>" />
+        </div>
+      </div>
+    </div>
+    <div class="order">
+      <div class="content3">
+        <div class="present-this-qr-code-at-the-entrance">
+          Present this QR code at the entrance
+        </div>
+        <div class="details">
+          <div class="_2-day-general-admission"><%= @ticket.event_type_value %></div>
+          <div class="june-5-6-2026-charleston-south-carolina">
+            June 5 + 6, 2026 · Charleston, South Carolina
+          </div>
+          <div class="riverfront-park-in-n-charleston-1061-everglades-ave-north-charleston-sc-29405">
+            Riverfront Park in N. Charleston 1061 Everglades Ave, North
+            Charleston, SC 29405
+          </div>
+        </div>
+        <div class="frame-6">
+          <div class="group-5">
+            <img class="dynamic-product-1" src="data:image/png;base64,<%= @qr_base64 %>" />
+          </div>
+        </div>
+        <div class="frame-168">
+          <div class="details2">
+            <div class="ticket-type">TICKET TYPE</div>
+            <div class="_2-day-general-admission-pass"><%= @ticket.event_type_value %></div>
+          </div>
+          <div class="details2">
+            <div class="gates-open">GATES OPEN</div>
+            <div class="_12-pm">12PM</div>
+          </div>
+        </div>
+        <div class="frame-169">
+          <div class="details2">
+            <div class="order-number">ORDER NUMBER</div>
+            <div class="ht-3509"><%= @order.order_number %></div>
+          </div>
+          <div class="details2">
+            <div class="price">EVENT DAY</div>
+            <div class="_219-00"><%= @ticket.event_day_value %></div>
+          </div>
+        </div>
+        <img class="vector-7" src="<%= embed.call('vector-70.svg') %>" />
+        <div class="_21-only-rain-or-shine-no-refunds-or-exchanges-lineup-subject-to-change-entry-subject-to-posted-terms-conditions">
+          21+ only. Rain or shine. No refunds or exchanges. Lineup subject to
+          change without warning. Entry subject to posted Terms &amp; Conditions.
+        </div>
+        <div class="frame-174">
+          <div class="frame-170">
+            <img class="base-icons-slash" src="<%= embed.call('base-icons-slash0.svg') %>" />
+            <div class="no-re-entry-due-to-venue-policy">
+              No re-entry due to venue policy.
+            </div>
+          </div>
+          <div class="frame-171">
+            <img class="base-icons-credit-card" src="<%= embed.call('base-icons-credit-card0.svg') %>" />
+            <div class="this-is-a-cashless-event-bring-debit-credit-cards">
+              This is a cashless event. Bring debit/credit cards.
+            </div>
+          </div>
+          <div class="frame-173">
+            <img class="base-icons-shopping-bag" src="<%= embed.call('base-icons-shopping-bag0.svg') %>" />
+            <div class="no-bags-larger-than-a-handheld-purse-we-are-not-responsible-for-lost-items-please-don-t-leave-bags-lying-around">
+              No bags larger than a handheld purse. We are not responsible for
+              lost items. Please don't leave bags lying around.
+            </div>
+          </div>
+          <div class="frame-172">
+            <img class="base-icons-droplet" src="<%= embed.call('base-icons-droplet0.svg') %>" />
+            <div class="camelbak-and-water-bottles-are-allowed-but-they-must-be-empty-water-filling-stations-are-available-throughout-the-grounds">
+              Camelbak and water bottles are allowed but they must be empty.
+              Water filling stations are available throughout the grounds.
+            </div>
+          </div>
+        </div>
+      </div>
+      <img
+        class="high-tide-festival-flower-royal-blue-rgb-1440-px-300-ppi-2"
+        src="<%= embed.call('high-tide-festival-flower-royal-blue-rgb-1440-px-300-ppi-20.png') %>"
+      />
+    </div>
+    <div class="frame-151">
+      <img class="high-tide-festival-high-tide-official-logo-sand-rgb-1440-px-300-ppi-1" src="<%= embed.call('high-tide-festival-high-tide-official-logo-sand-rgb-1440-px-300-ppi-10.png') %>" />
+      <img class="high-tide-festival-flower-sand-rgb-1440-px-300-ppi-1" src="<%= embed.call('high-tide-festival-flower-sand-rgb-1440-px-300-ppi-10.png') %>" />
+      <img class="high-tide-festival-high-tide-official-logo-sand-rgb-1440-px-300-ppi-2" src="<%= embed.call('high-tide-festival-high-tide-official-logo-sand-rgb-1440-px-300-ppi-20.png') %>" />
+      <img class="high-tide-festival-flower-sand-rgb-1440-px-300-ppi-2" src="<%= embed.call('high-tide-festival-flower-sand-rgb-1440-px-300-ppi-20.png') %>" />
+      <img class="high-tide-festival-high-tide-official-logo-sand-rgb-1440-px-300-ppi-3" src="<%= embed.call('high-tide-festival-high-tide-official-logo-sand-rgb-1440-px-300-ppi-30.png') %>" />
+      <img class="high-tide-festival-flower-sand-rgb-1440-px-300-ppi-3" src="<%= embed.call('high-tide-festival-flower-sand-rgb-1440-px-300-ppi-30.png') %>" />
+      <img class="high-tide-festival-high-tide-official-logo-sand-rgb-1440-px-300-ppi-4" src="<%= embed.call('high-tide-festival-high-tide-official-logo-sand-rgb-1440-px-300-ppi-40.png') %>" />
+      <img class="high-tide-festival-flower-sand-rgb-1440-px-300-ppi-4" src="<%= embed.call('high-tide-festival-flower-sand-rgb-1440-px-300-ppi-40.png') %>" />
+      <img class="high-tide-festival-high-tide-official-logo-sand-rgb-1440-px-300-ppi-5" src="<%= embed.call('high-tide-festival-high-tide-official-logo-sand-rgb-1440-px-300-ppi-50.png') %>" />
+    </div>
+    <div
+      class="frame-17"
+      style="background: url('<%= embed.call('frame-170.png') %>') center; background-size: cover; background-repeat: no-repeat;"
+    >
+      <div class="frame-131">
+        <div class="social-icons">
+          <img class="fa-6-brands-instagram" src="<%= embed.call('fa-6-brands-instagram0.svg') %>" />
+          <div class="ri-facebook-fill">
+            <img class="frame-24" src="<%= embed.call('frame-240.svg') %>" />
+          </div>
+          <img class="ic-baseline-tiktok" src="<%= embed.call('ic-baseline-tiktok0.svg') %>" />
+          <div class="frame">
+            <img class="group" src="<%= embed.call('group0.svg') %>" />
+          </div>
+        </div>
+        <div class="copyright-2025-high-tide-festival">
+          Copyright &copy; <%= Time.now.year %> High Tide Festival
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

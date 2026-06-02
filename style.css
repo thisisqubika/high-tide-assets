@@ -1,0 +1,591 @@
+.qr-code,
+.qr-code * {
+  box-sizing: border-box;
+}
+.qr-code {
+  background: var(--background-primary, #f6f5ee);
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  position: relative;
+  overflow: hidden;
+}
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-none, 0px);
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.header {
+  padding: var(--spacing-xl, 24px) var(--spacing-lg, 16px)
+    var(--spacing-xl, 24px) var(--spacing-lg, 16px);
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.logomark {
+  flex-shrink: 0;
+  width: 200px;
+  height: 79px;
+  position: relative;
+}
+.content2 {
+  border-radius: 13.75px;
+  width: 100.5%;
+  height: 100%;
+  position: absolute;
+  right: -0.5%;
+  left: 0%;
+  bottom: 0%;
+  top: 0%;
+  overflow: hidden;
+}
+.image-2-vectorized {
+  width: 185px;
+  height: 75px;
+  position: absolute;
+  left: 8px;
+  top: 4px;
+  overflow: visible;
+}
+.order {
+  background: #d1e1ef;
+  padding: var(--spacing-6xl, 80px) var(--spacing-3xl, 40px)
+    var(--spacing-6xl, 80px) var(--spacing-3xl, 40px);
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.content3 {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-3xl, 40px);
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.present-this-qr-code-at-the-entrance {
+  color: #231f20;
+  text-align: center;
+  font-family: "Karla-Regular", sans-serif;
+  font-size: 22px;
+  font-weight: 400;
+  position: relative;
+  align-self: stretch;
+}
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm, 8px);
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+._2-day-general-admission {
+  color: #36609a;
+  text-align: center;
+  font-family: "TayAmaya-Regular", sans-serif;
+  font-size: 55px;
+  font-weight: 400;
+  position: relative;
+  align-self: stretch;
+  -webkit-text-stroke: 1px #36609a;
+}
+.june-5-6-2026-charleston-south-carolina {
+  color: #231f20;
+  text-align: center;
+  font-family: "Karla-Regular", sans-serif;
+  font-size: 22px;
+  font-weight: 400;
+  position: relative;
+  align-self: stretch;
+}
+.riverfront-park-in-n-charleston-1061-everglades-ave-north-charleston-sc-29405 {
+  color: #231f20;
+  text-align: center;
+  font-family: "Karla-Regular", sans-serif;
+  font-size: 22px;
+  font-weight: 400;
+  position: relative;
+  align-self: stretch;
+}
+.frame-6 {
+  display: flex;
+  flex-direction: column;
+  gap: 22.76px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 456px;
+  height: 455px;
+  position: relative;
+}
+.group-5 {
+  align-self: stretch;
+  flex-shrink: 0;
+  height: 456px;
+  position: static;
+  aspect-ratio: 1;
+}
+.dynamic-product-1 {
+  width: 456px;
+  height: 456px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  object-fit: cover;
+}
+.qr-code2 {
+  color: #d4d4d4;
+  text-align: center;
+  font-family: "Inter-Medium", sans-serif;
+  font-size: 33.0846061706543px;
+  letter-spacing: 0.03em;
+  font-weight: 500;
+  position: absolute;
+  left: 35.69px;
+  top: 211.19px;
+  width: 385.13px;
+  height: 31.36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.frame-168 {
+  display: flex;
+  flex-direction: row;
+  gap: var(--spacing-2xl, 32px);
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.details2 {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm, 8px);
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex: 1;
+  position: relative;
+}
+.ticket-type {
+  color: var(--text-primary, #0d3459);
+  text-align: left;
+  font-family: "Karla-Medium", sans-serif;
+  font-size: 22px;
+  font-weight: 500;
+  position: relative;
+  align-self: stretch;
+}
+._2-day-general-admission-pass {
+  color: var(--text-primary, #0d3459);
+  text-align: left;
+  font-family: "Karla-Regular", sans-serif;
+  font-size: 22px;
+  font-weight: 400;
+  position: relative;
+  align-self: stretch;
+}
+.price {
+  color: var(--text-primary, #0d3459);
+  text-align: left;
+  font-family: "Karla-Medium", sans-serif;
+  font-size: 22px;
+  font-weight: 500;
+  position: relative;
+  align-self: stretch;
+}
+._219-00 {
+  color: var(--text-primary, #0d3459);
+  text-align: left;
+  font-family: "Karla-Regular", sans-serif;
+  font-size: 22px;
+  font-weight: 400;
+  position: relative;
+  align-self: stretch;
+}
+.frame-169 {
+  display: flex;
+  flex-direction: row;
+  gap: var(--spacing-2xl, 32px);
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.order-number {
+  color: var(--text-primary, #0d3459);
+  text-align: left;
+  font-family: "Karla-Medium", sans-serif;
+  font-size: 22px;
+  font-weight: 500;
+  position: relative;
+  align-self: stretch;
+}
+.ht-3509 {
+  color: var(--text-primary, #0d3459);
+  text-align: left;
+  font-family: "Karla-Regular", sans-serif;
+  font-size: 22px;
+  font-weight: 400;
+  position: relative;
+  align-self: stretch;
+}
+.gates-open {
+  color: var(--text-primary, #0d3459);
+  text-align: left;
+  font-family: "Karla-Medium", sans-serif;
+  font-size: 22px;
+  font-weight: 500;
+  position: relative;
+  align-self: stretch;
+}
+._12-pm {
+  color: var(--text-primary, #0d3459);
+  text-align: left;
+  font-family: "Karla-Regular", sans-serif;
+  font-size: 22px;
+  font-weight: 400;
+  position: relative;
+  align-self: stretch;
+}
+.vector-7 {
+  align-self: stretch;
+  flex-shrink: 0;
+  height: 0px;
+  position: relative;
+  overflow: visible;
+}
+._21-only-rain-or-shine-no-refunds-or-exchanges-lineup-subject-to-change-entry-subject-to-posted-terms-conditions {
+  color: var(--text-quaternary, #667085);
+  text-align: left;
+  font-family: "Karla-Medium", sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  position: relative;
+  align-self: stretch;
+}
+.frame-174 {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg, 16px);
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.frame-170 {
+  display: flex;
+  flex-direction: row;
+  gap: var(--spacing-lg, 16px);
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.base-icons-slash {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  position: relative;
+  overflow: visible;
+}
+.no-re-entry-due-to-venue-policy {
+  color: var(--text-quaternary, #667085);
+  text-align: left;
+  font-family: "Karla-Medium", sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  position: relative;
+}
+.frame-171 {
+  display: flex;
+  flex-direction: row;
+  gap: var(--spacing-lg, 16px);
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.base-icons-credit-card {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  position: relative;
+  overflow: visible;
+}
+.this-is-a-cashless-event-bring-debit-credit-cards {
+  color: var(--text-quaternary, #667085);
+  text-align: left;
+  font-family: "Karla-Medium", sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  position: relative;
+  width: 488px;
+}
+.frame-173 {
+  display: flex;
+  flex-direction: row;
+  gap: var(--spacing-lg, 16px);
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.base-icons-shopping-bag {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  position: relative;
+  overflow: visible;
+}
+.no-bags-larger-than-a-handheld-purse-we-are-not-responsible-for-lost-items-please-don-t-leave-bags-lying-around {
+  color: var(--text-quaternary, #667085);
+  text-align: left;
+  font-family: "Karla-Medium", sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  position: relative;
+  width: 488px;
+}
+.frame-172 {
+  display: flex;
+  flex-direction: row;
+  gap: var(--spacing-lg, 16px);
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.base-icons-droplet {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  position: relative;
+  overflow: visible;
+}
+.camelbak-and-water-bottles-are-allowed-but-they-must-be-empty-water-filling-stations-are-available-throughout-the-grounds {
+  color: var(--text-quaternary, #667085);
+  text-align: left;
+  font-family: "Karla-Medium", sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  position: relative;
+  width: 488px;
+}
+.high-tide-festival-flower-royal-blue-rgb-1440-px-300-ppi-2 {
+  flex-shrink: 0;
+  width: 174px;
+  height: 123px;
+  position: absolute;
+  left: 530.13px;
+  top: -67px;
+  transform-origin: 0 0;
+  transform: rotate(13.7deg) scale(1, 1);
+  object-fit: cover;
+  aspect-ratio: 174/123;
+}
+.frame-151 {
+  background: #0b4166;
+  padding: 20px 10px 20px 10px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 600px;
+  position: relative;
+  overflow: hidden;
+}
+.high-tide-festival-high-tide-official-logo-sand-rgb-1440-px-300-ppi-1 {
+  flex-shrink: 0;
+  width: 81px;
+  height: 30px;
+  position: relative;
+  object-fit: cover;
+  aspect-ratio: 81/30;
+}
+.high-tide-festival-flower-sand-rgb-1440-px-300-ppi-1 {
+  flex-shrink: 0;
+  width: 24px;
+  height: 17px;
+  position: relative;
+  object-fit: cover;
+  aspect-ratio: 24/17;
+}
+.high-tide-festival-high-tide-official-logo-sand-rgb-1440-px-300-ppi-2 {
+  flex-shrink: 0;
+  width: 81px;
+  height: 30px;
+  position: relative;
+  object-fit: cover;
+  aspect-ratio: 81/30;
+}
+.high-tide-festival-flower-sand-rgb-1440-px-300-ppi-2 {
+  flex-shrink: 0;
+  width: 24px;
+  height: 17px;
+  position: relative;
+  object-fit: cover;
+  aspect-ratio: 24/17;
+}
+.high-tide-festival-high-tide-official-logo-sand-rgb-1440-px-300-ppi-3 {
+  flex-shrink: 0;
+  width: 81px;
+  height: 30px;
+  position: relative;
+  object-fit: cover;
+  aspect-ratio: 81/30;
+}
+.high-tide-festival-flower-sand-rgb-1440-px-300-ppi-3 {
+  flex-shrink: 0;
+  width: 24px;
+  height: 17px;
+  position: relative;
+  object-fit: cover;
+  aspect-ratio: 24/17;
+}
+.high-tide-festival-high-tide-official-logo-sand-rgb-1440-px-300-ppi-4 {
+  flex-shrink: 0;
+  width: 81px;
+  height: 30px;
+  position: relative;
+  object-fit: cover;
+  aspect-ratio: 81/30;
+}
+.high-tide-festival-flower-sand-rgb-1440-px-300-ppi-4 {
+  flex-shrink: 0;
+  width: 24px;
+  height: 17px;
+  position: relative;
+  object-fit: cover;
+  aspect-ratio: 24/17;
+}
+.high-tide-festival-high-tide-official-logo-sand-rgb-1440-px-300-ppi-5 {
+  flex-shrink: 0;
+  width: 81px;
+  height: 30px;
+  position: relative;
+  object-fit: cover;
+  aspect-ratio: 81/30;
+}
+.frame-17 {
+  padding: 49px 134px 49px 134px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.frame-131 {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  align-items: center;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 332px;
+  position: relative;
+}
+.social-icons {
+  padding: 16px 0px 16px 0px;
+  display: flex;
+  flex-direction: row;
+  gap: 50px;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+}
+.fa-6-brands-instagram {
+  flex-shrink: 0;
+  width: 24.5px;
+  height: 28px;
+  position: relative;
+  overflow: visible;
+}
+.ri-facebook-fill {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  position: relative;
+  overflow: hidden;
+}
+.frame-24 {
+  width: 12.25px;
+  height: 23.33px;
+  position: absolute;
+  left: 8.17px;
+  top: 2.33px;
+  overflow: visible;
+}
+.ic-baseline-tiktok {
+  flex-shrink: 0;
+  width: 30px;
+  height: 30px;
+  position: relative;
+  overflow: visible;
+}
+.frame {
+  flex-shrink: 0;
+  width: 30px;
+  height: 30px;
+  position: relative;
+  overflow: hidden;
+}
+.group {
+  width: 87.5%;
+  height: 87.5%;
+  position: absolute;
+  right: 6.25%;
+  left: 6.25%;
+  bottom: 6.25%;
+  top: 6.25%;
+  overflow: visible;
+}
+.copyright-2025-high-tide-festival {
+  color: #ffffff;
+  text-align: center;
+  font-family: "HarmoniaSansW01Regular-Regular", sans-serif;
+  font-size: 14px;
+  line-height: 135.5%;
+  font-weight: 400;
+  position: relative;
+  align-self: stretch;
+  height: 15px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
